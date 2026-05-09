@@ -1,0 +1,8 @@
+[2m10:18:16[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/[39m
+AggregateError [ENOBUFS]: 
+    at internalConnectMultiple (node:net:1142:49)
+    at internalConnectMultiple (node:net:1218:5)
+    at internalConnectMultiple (node:net:1218:5)
+    at defaultTriggerAsyncIdScope (node:internal/async_hooks:472:18)
+    at GetAddrInfoReqWrap.emitLookup [as callback] (node:net:1560:7)
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:134:8)
